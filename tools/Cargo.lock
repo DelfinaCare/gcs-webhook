@@ -37,9 +37,9 @@ dependencies = [
 
 [[package]]
 name = "cargo-auditable"
-version = "0.7.7"
+version = "0.7.8"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ccdd489bc94d1338cd04389a842e00661300331ec915fb376b4810ef7d480b5d"
+checksum = "fb53604bb3adb21bf08e2ba8277a9b6aa33e3d67345adf53f9889a71b3978cf2"
 dependencies = [
  "auditable-serde",
  "cargo_metadata",
