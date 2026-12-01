@@ -70,7 +70,7 @@ jobs:
           provenance: true
 
       - name: Generate and upload SBOM to GitHub Release
-        uses: anchore/sbom-action@v0.24.3
+        uses: anchore/sbom-action@v0.24.4
         with:
           image: ${{ env.REGISTRY }}/${{ env.IMAGE_NAME }}@${{ steps.push.outputs.digest }}
           upload-release-assets: true
